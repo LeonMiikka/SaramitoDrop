@@ -1,0 +1,5 @@
+/home/kali/Documents/basilisk-play/cmake-build-debug/CMakeFiles/build_saramito.dir
+/home/kali/Documents/basilisk-play/cmake-build-debug/CMakeFiles/build_sd.dir
+/home/kali/Documents/basilisk-play/cmake-build-debug/CMakeFiles/build_sd_main.dir
+/home/kali/Documents/basilisk-play/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/kali/Documents/basilisk-play/cmake-build-debug/CMakeFiles/rebuild_cache.dir
